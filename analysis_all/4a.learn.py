@@ -48,7 +48,14 @@ if __name__ == '__main__': # This solves a crazy weird bug in the joblib!
     '''
 
     sc.tl.tsne(adata)
-    sc.tl.umap(adata, min_dist=0.2)
+    sc.tl.umap(adata, min_dist=0.3)
+
+    sc.tl.dendrogram(adata, groupby='organ')
+    sc.tl.dendrogram(adata, groupby='tissue')
+    sc.tl.dendrogram(adata, groupby='sex')
+    sc.tl.dendrogram(adata, groupby='disease_state')
+    sc.tl.dendrogram(adata, groupby='disease_label')
+    sc.tl.dendrogram(adata, groupby='sample_type')
 
     # Perform clustering - using highly variable genes
     res = [2.0, 1.5, 1.0, 0.9, 0.8, 0.7, 0.6, 0.5, 0.4, 0.3, 0.2, 0.1]
