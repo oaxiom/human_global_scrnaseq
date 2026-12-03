@@ -5,7 +5,10 @@ Pack the scRNA-seq data using scanpy, prep for scran normalisation
 
 """
 
-import logging, matplotlib, os, sys, glob
+import matplotlib
+import os
+import glob
+
 import scanpy as sc
 import matplotlib.pyplot as plt
 from matplotlib import colors
@@ -54,7 +57,7 @@ fh.write('\t'.join(['replicate', 'sample_type', 'organ', 'tissue', 'disease_stat
         'method', 'age', 'sex', 'ethnicity']))
 fh.write('\n')
 
-dummy_run = False
+dummy_run = True
 
 for f in sorted(list(glob.glob('../tecounts/*/*.gz'))):
     if 'spliced' in f: continue
@@ -71,7 +74,56 @@ for f in sorted(list(glob.glob('../tecounts/*/*.gz'))):
 
     tissue = f.split('/')[2]
 
-    if tissue == 'adult_heart':
+    if tissue == 'adult_bladder':
+        organ = 'Bladder'
+        sample_type = 'Bladder'
+        tissue = 'Bladder'
+        disease_state = 'Normal'
+        disease_label = "Healthy"
+        age, sex, ethnicity = age_sex_ethnicity_parser(bf.split('_')[3])
+
+    elif tissue == 'adult_dorsolateral_prefrontal_cortex':
+        organ = 'Brain'
+        sample_type = 'Dorsolateral prefrontal cortex'
+        tissue = 'Dorsolateral prefrontal cortex'
+        if 'Ctrl' in f:
+            disease_state = 'Normal'
+            disease_label = "Healthy"
+        else:
+            disease_state = 'Diseased'
+            disease_label = "Parkinson's disease"
+
+    elif tissue == 'adult_endometrium':
+        organ = 'Endometrium'
+        sample_type = 'Endometrium biopsy'
+        tissue = 'Endometrium'
+        if 'endometriosis' in bf:
+            disease_state = 'Diseased'
+            disease_label = "Endometriosis"
+            age = bf.split('_')[2].replace('Y', '')
+        else:
+            disease_state = 'Normal'
+            disease_label = "Healthy"
+            if 'YMA' in bf: # These samples were labelled 18-34Y
+                age = '30'
+            elif 'AMA' in bf: # Labelled >40Y
+                age = '45'
+            elif 'endometrium_old' in bf:
+                age = '45'
+            elif 'endometrium_young' in bf:
+                age = '35'
+            else:
+                age, sex, ethnicity = age_sex_ethnicity_parser(bf.split('_')[3])
+        sex = 'Female'
+
+    elif tissue == 'adult_eye':
+        organ = 'Eye'
+        sample_type = 'RPE'
+        tissue = 'Eye'
+        disease_state = 'Normal'
+        disease_label = "Healthy"
+
+    elif tissue == 'adult_heart':
         organ = 'Heart'
         sample_type = 'Heart post-mortem sample'
         tissue = 'Heart'
@@ -97,31 +149,6 @@ for f in sorted(list(glob.glob('../tecounts/*/*.gz'))):
         if 'cells' in bf: method = 'scRNA-seq'
         elif 'nuclei' in bf: method = 'snRNA-seq'
 
-    elif tissue == 'adult_eye':
-        organ = 'Eye'
-        sample_type = 'RPE'
-        tissue = 'Eye'
-        disease_state = 'Normal'
-        disease_label = "Healthy"
-
-    elif tissue == 'adult_endometrium':
-        organ = 'Endometrium'
-        sample_type = 'Endometrium biopsy'
-        tissue = 'Endometrium'
-        disease_state = 'Normal'
-        disease_label = "Healthy"
-        if 'YMA' in bf: # These samples were labelled 18-34Y
-            age = '30'
-        elif 'AMA' in bf: # Labelled >40Y
-            age = '45'
-        elif 'endometrium_old' in bf:
-            age = '45'
-        elif 'endometrium_young' in bf:
-            age = '35'
-        else:
-            age, sex, ethnicity = age_sex_ethnicity_parser(bf.split('_')[3])
-        sex = 'Female'
-
     elif tissue == 'adult_ileum':
         organ = 'Ileum'
         sample_type = 'Ileum biopsy'
@@ -133,35 +160,66 @@ for f in sorted(list(glob.glob('../tecounts/*/*.gz'))):
             disease_state = 'Normal'
             disease_label = "Healthy"
 
-    elif tissue == 'adult_dorsolateral_prefrontal_cortex':
-        organ = 'Brain'
-        sample_type = 'Dorsolateral prefrontal cortex'
-        tissue = 'Dorsolateral prefrontal cortex'
-        if 'Ctrl' in f:
-            disease_state = 'Normal'
-            disease_label = "Healthy"
-        else:
+    elif tissue == 'adult_liver':
+        organ = 'Liver'
+        sample_type = 'Liver biopsy'
+        tissue = 'Liver'
+        disease_state = 'Normal'
+        disease_label = "Healthy"
+        if 'fibrosis' in f:
             disease_state = 'Diseased'
-            disease_label = "Parkinson's disease"
+            disease_label = 'Fibrosis'
+        method = 'snRNA-seq'
+        age, sex, ethnicity = age_sex_ethnicity_parser(bf.split('_')[3])
 
-    elif tissue == 'adult_skin':
-        organ = 'Skin'
-        sample_type = 'Skin biopsy'
-        tissue = 'Skin'
-        if '.NS_' in f:
-            disease_state = 'Normal'
-            disease_label = "Healthy"
-        elif '.PNS_' in f: # Psoriasis, but proximal
-            disease_state = 'Normal'
-            disease_label = "Healthy"
-        elif '.PS_' in f:
+    elif tissue == 'adult_lung':
+        organ = 'Lung'
+        if '_all_' in f: sample_type = 'Lung CD235a-'
+        elif '_linsort_' in f: sample_type = 'Lung CD31+ CD45+ EPCAM+ CD235a-'
+        tissue = 'Lung'
+        disease_state = 'Normal'
+        disease_label = "Healthy"
+        if 'IPF.' in f:
             disease_state = 'Diseased'
-            disease_label = "Psoriasis"
+            disease_label = 'IPF'
+        if 'scleroderma' in f:
+            disease_state = 'Diseased'
+            disease_label = 'Scleroderma'
+        method = 'sn'
+
+    elif tissue == 'adult_mouth':
+        organ = 'Mouth'
+        sample_type = 'Mouth biopsy'
+        if 'gingiva' in bf:
+            tissue = 'Gingiva'
+        if 'periodontitis' in bf:
+            disease_state = 'Diseased'
+            if 'mild_' in bf:
+                disease_label = 'Periodontitis (Severe)'
+            elif 'severe_' in bf:
+                disease_label = 'Periodontitis (Mild)'
+        else:
+            disease_state = 'Normal'
+            disease_label = "Healthy"
+
+    elif tissue == 'adult_ovary':
+        organ = 'Ovary'
+        sample_type = 'Ovary'
+        tissue = 'Ovary'
+        disease_state = 'Normal'
+        disease_label = "Healthy"
 
     elif tissue == 'adult_pancreas':
         organ = 'Pancreas'
         sample_type = 'Pancreas sample'
         tissue = 'Pancreas'
+        disease_state = 'Normal'
+        disease_label = "Healthy"
+
+    elif tissue == 'adult_pbmc':
+        organ = 'Blood'
+        sample_type = 'PBMC'
+        tissue = 'PBMC'
         disease_state = 'Normal'
         disease_label = "Healthy"
 
@@ -179,12 +237,19 @@ for f in sorted(list(glob.glob('../tecounts/*/*.gz'))):
             if 'rp1' in f: age = '85'
             elif 'rp2' in f: age = '90'
 
-    elif tissue == 'adult_ovary':
-        organ = 'Ovary'
-        sample_type = 'Ovary'
-        tissue = 'Ovary'
-        disease_state = 'Normal'
-        disease_label = "Healthy"
+    elif tissue == 'adult_skin':
+        organ = 'Skin'
+        sample_type = 'Skin biopsy'
+        tissue = 'Skin'
+        if '.NS_' in f:
+            disease_state = 'Normal'
+            disease_label = "Healthy"
+        elif '.PNS_' in f: # Psoriasis, but proximal
+            disease_state = 'Normal'
+            disease_label = "Healthy"
+        elif '.PS_' in f:
+            disease_state = 'Diseased'
+            disease_label = "Psoriasis"
 
     elif tissue == 'adult_testes':
         organ = 'Testes'
@@ -194,41 +259,6 @@ for f in sorted(list(glob.glob('../tecounts/*/*.gz'))):
         disease_label = "Healthy"
         sex = 'Male'
 
-    elif tissue == 'adult_pbmc':
-        organ = 'Blood'
-        sample_type = 'PBMC'
-        tissue = 'PBMC'
-        disease_state = 'Normal'
-        disease_label = "Healthy"
-
-    elif tissue == 'adult_lung':
-        organ = 'Lung'
-        if '_all_' in f: sample_type = 'Lung CD235a-'
-        elif '_linsort_' in f: sample_type = 'Lung CD31+ CD45+ EPCAM+ CD235a-'
-        tissue = 'Lung'
-        disease_state = 'Normal'
-        disease_label = "Healthy"
-        if 'IPF.' in f:
-            disease_state = 'Diseased'
-            disease_label = 'IPF'
-        if 'scleroderma' in f:
-            disease_state = 'Diseased'
-            disease_label = 'Scleroderma'
-        method = 'sn'
-
-    elif tissue == 'adult_liver':
-        organ = 'Liver'
-        sample_type = 'Liver biopsy'
-        tissue = 'Liver'
-        disease_state = 'Normal'
-        disease_label = "Healthy"
-        if 'fibrosis' in f:
-            disease_state = 'Diseased'
-            disease_label = 'Fibrosis'
-        method = 'snRNA-seq'
-        age, sex, ethnicity = age_sex_ethnicity_parser(bf.split('_')[3])
-
-    # TODO: Azheimers
 
     obs_add={
         'replicate': bf,
