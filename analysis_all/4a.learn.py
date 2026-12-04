@@ -1,6 +1,5 @@
-import logging, matplotlib, os, sys
+import matplotlib
 import scanpy as sc
-import scvelo as scv
 import scanpy.external as sce
 import matplotlib.pyplot as plt
 
@@ -9,7 +8,6 @@ sc.settings.verbosity = 3
 sc.set_figure_params(dpi=200, dpi_save=300)
 matplotlib.rcParams['font.size'] = 6
 sc.settings.autoshow = False
-scv.settings.autoshow = False
 
 if __name__ == '__main__': # This solves a crazy weird bug in the joblib!
 
@@ -28,7 +26,7 @@ if __name__ == '__main__': # This solves a crazy weird bug in the joblib!
     # Calculate the visualizations
     sc.pp.scale(adata, max_value=10, zero_center=False)
 
-    sc.pp.pca(adata, n_comps=100, use_highly_variable=True, svd_solver='arpack')
+    sc.pp.pca(adata, n_comps=100, svd_solver='arpack')
     sc.pl.pca_variance_ratio(adata, log=True, save='-pca_variance.pdf')
 
     sce.pp.harmony_integrate(adata, 'replicate',
@@ -63,11 +61,6 @@ if __name__ == '__main__': # This solves a crazy weird bug in the joblib!
         sc.tl.leiden(adata, resolution=r,
                      key_added=f'leiden_r{r:.2f}',
                      flavor='igraph', n_iterations=2)
-
-    #adata.write('./scvelo/learned-scvelo.h5ad')
-
-    #del adata.layers["spliced"] # Remove these to save space
-    #del adata.layers["unspliced"]
 
     adata.write('./learned-noscvelo.h5ad')
 

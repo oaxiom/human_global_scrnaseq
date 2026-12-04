@@ -57,7 +57,7 @@ fh.write('\t'.join(['replicate', 'sample_type', 'organ', 'tissue', 'disease_stat
         'method', 'age', 'sex', 'ethnicity']))
 fh.write('\n')
 
-dummy_run = True
+dummy_run = False
 
 for f in sorted(list(glob.glob('../tecounts/*/*.gz'))):
     if 'spliced' in f: continue
