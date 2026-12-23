@@ -11,7 +11,6 @@ import glob
 
 import scanpy as sc
 import matplotlib.pyplot as plt
-from matplotlib import colors
 from glbase3 import glload
 import anndata
 
@@ -59,7 +58,7 @@ fh.write('\n')
 
 dummy_run = False
 
-for f in sorted(list(glob.glob('../tecounts/*/*.gz'))):
+for f in sorted(list(glob.glob('../tecounts/adult*/tecounts/*.gz'))):
     if 'spliced' in f: continue
     if 'barcode' in f: continue
 
@@ -74,7 +73,21 @@ for f in sorted(list(glob.glob('../tecounts/*/*.gz'))):
 
     tissue = f.split('/')[2]
 
-    if tissue == 'adult_bladder':
+    if tissue == 'adult_adipose':
+        organ = 'Adipose'
+        sample_type = 'Adipose'
+        if 'WAT' in bf:
+            tissue = 'Adipose (White)'
+        if 'sub' in bf:
+            tissue = f'{tissue} (Subcutaneous)'
+        elif 'ome' in bf:
+            tissue = f'{tissue} (Omental)'
+
+        disease_state = 'Normal'
+        disease_label = "Healthy"
+        age, sex, ethnicity = age_sex_ethnicity_parser(bf.split('_')[3])
+
+    elif tissue == 'adult_bladder':
         organ = 'Bladder'
         sample_type = 'Bladder'
         tissue = 'Bladder'
@@ -259,6 +272,9 @@ for f in sorted(list(glob.glob('../tecounts/*/*.gz'))):
         disease_label = "Healthy"
         sex = 'Male'
 
+    else:
+        print(f'Unexpected tissue: {tissue}')
+        1/0
 
     obs_add={
         'replicate': bf,

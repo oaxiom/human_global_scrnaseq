@@ -26,7 +26,7 @@ sc.tl.leiden(adata, key_added='quick_clusters', resolution=0.5, flavor='igraph',
 compute_sum_factors(adata, clusters='quick_clusters',
                             parallelize=False, # True == broken?
                             algorithm='CVXPY',
-                            max_size=8000,
+                            max_size=12000,
                             min_mean=0.1,
                             plotting=True,
                             lower_bound=0.4,
