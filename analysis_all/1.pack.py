@@ -73,6 +73,8 @@ for f in sorted(list(glob.glob('../tecounts/adult*/tecounts/*.gz'))):
 
     tissue = f.split('/')[2]
 
+    print(f'>>> {bf}')
+
     if tissue == 'adult_adipose':
         organ = 'Adipose'
         sample_type = 'Adipose'
@@ -85,7 +87,7 @@ for f in sorted(list(glob.glob('../tecounts/adult*/tecounts/*.gz'))):
 
         disease_state = 'Normal'
         disease_label = "Healthy"
-        age, sex, ethnicity = age_sex_ethnicity_parser(bf.split('_')[3])
+        #age, sex, ethnicity = age_sex_ethnicity_parser(bf.split('_')[3])
 
     elif tissue == 'adult_bladder':
         organ = 'Bladder'
@@ -126,7 +128,11 @@ for f in sorted(list(glob.glob('../tecounts/adult*/tecounts/*.gz'))):
             elif 'endometrium_young' in bf:
                 age = '35'
             else:
-                age, sex, ethnicity = age_sex_ethnicity_parser(bf.split('_')[3])
+                t = bf.split('_')
+                if 'Y' in t[2]:
+                    age, sex, ethnicity = age_sex_ethnicity_parser(bf.split('_')[2])
+                elif 'Y' in t[3]:
+                    age, sex, ethnicity = age_sex_ethnicity_parser(bf.split('_')[3])
         sex = 'Female'
 
     elif tissue == 'adult_eye':
@@ -249,6 +255,17 @@ for f in sorted(list(glob.glob('../tecounts/adult*/tecounts/*.gz'))):
         elif '_aged' in f:
             if 'rp1' in f: age = '85'
             elif 'rp2' in f: age = '90'
+
+    elif tissue == 'adult_skeletal_muscle':
+        organ = 'Skeletal Muscle'
+        sample_type = 'Skin biopsy'
+        tissue = 'Skin'
+        disease_state = 'Normal'
+        disease_label = "Healthy"
+        if 'old' in f: # No other details;
+            age = 'Old'
+        else:
+            age = 'Young'
 
     elif tissue == 'adult_skin':
         organ = 'Skin'
