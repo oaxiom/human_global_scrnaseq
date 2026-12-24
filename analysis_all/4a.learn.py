@@ -29,7 +29,7 @@ if __name__ == '__main__': # This solves a crazy weird bug in the joblib!
     sc.pp.pca(adata, n_comps=100, svd_solver='arpack')
     sc.pl.pca_variance_ratio(adata, log=True, save='-pca_variance.pdf')
 
-    sce.pp.harmony_integrate(adata, 'replicate',
+    sc.pp.harmony_integrate(adata, 'replicate',
         adjusted_basis='X_pca',
         # decreasing theta and increasing lambda, to achieve a less integrated embedding
         theta=1, # default value is 1.0 ?! Although the docs say it is 2.0 in the R version.
