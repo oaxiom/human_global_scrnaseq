@@ -1,0 +1,278 @@
+replicate	sample_type	organ	tissue	disease_state	disease_label	method	age	sex	ethnicity
+Hs_adipose_WAT_ome_healthy.rp1	Adipose	Adipose	Adipose (White) (Omental)	Normal	Healthy	?	?	?	?	Adipose-Normal	Adipose-Healthy	Adipose (White) (Omental)-Normal	Adipose (White) (Omental)-Healthy
+Hs_adipose_WAT_ome_healthy.rp2	Adipose	Adipose	Adipose (White) (Omental)	Normal	Healthy	?	?	?	?	Adipose-Normal	Adipose-Healthy	Adipose (White) (Omental)-Normal	Adipose (White) (Omental)-Healthy
+Hs_adipose_WAT_ome_healthy.rp3	Adipose	Adipose	Adipose (White) (Omental)	Normal	Healthy	?	?	?	?	Adipose-Normal	Adipose-Healthy	Adipose (White) (Omental)-Normal	Adipose (White) (Omental)-Healthy
+Hs_adipose_WAT_ome_healthy.rp4	Adipose	Adipose	Adipose (White) (Omental)	Normal	Healthy	?	?	?	?	Adipose-Normal	Adipose-Healthy	Adipose (White) (Omental)-Normal	Adipose (White) (Omental)-Healthy
+Hs_adipose_WAT_ome_healthy.rp5	Adipose	Adipose	Adipose (White) (Omental)	Normal	Healthy	?	?	?	?	Adipose-Normal	Adipose-Healthy	Adipose (White) (Omental)-Normal	Adipose (White) (Omental)-Healthy
+Hs_adipose_WAT_sub_healthy.rp1	Adipose	Adipose	Adipose (White) (Subcutaneous)	Normal	Healthy	?	?	?	?	Adipose-Normal	Adipose-Healthy	Adipose (White) (Subcutaneous)-Normal	Adipose (White) (Subcutaneous)-Healthy
+Hs_adipose_WAT_sub_healthy.rp2	Adipose	Adipose	Adipose (White) (Subcutaneous)	Normal	Healthy	?	?	?	?	Adipose-Normal	Adipose-Healthy	Adipose (White) (Subcutaneous)-Normal	Adipose (White) (Subcutaneous)-Healthy
+Hs_adipose_WAT_sub_healthy.rp3	Adipose	Adipose	Adipose (White) (Subcutaneous)	Normal	Healthy	?	?	?	?	Adipose-Normal	Adipose-Healthy	Adipose (White) (Subcutaneous)-Normal	Adipose (White) (Subcutaneous)-Healthy
+Hs_adipose_WAT_sub_healthy.rp4	Adipose	Adipose	Adipose (White) (Subcutaneous)	Normal	Healthy	?	?	?	?	Adipose-Normal	Adipose-Healthy	Adipose (White) (Subcutaneous)-Normal	Adipose (White) (Subcutaneous)-Healthy
+Hs_bladder_healthy_35YF.rp1	Bladder	Bladder	Bladder	Normal	Healthy	?	35	Female	NA	Bladder-Normal	Bladder-Healthy	Bladder-Normal	Bladder-Healthy
+Hs_bladder_healthy_47YM.rp1	Bladder	Bladder	Bladder	Normal	Healthy	?	47	Male	NA	Bladder-Normal	Bladder-Healthy	Bladder-Normal	Bladder-Healthy
+Hs_bladder_healthy_48YM.rp1	Bladder	Bladder	Bladder	Normal	Healthy	?	48	Male	NA	Bladder-Normal	Bladder-Healthy	Bladder-Normal	Bladder-Healthy
+Hs_endometrium_24Y_endometriosis.rpEMS3	Endometrium biopsy	Endometrium	Endometrium	Diseased	Endometriosis	?	24	Female	?	Endometrium-Diseased	Endometrium-Endometriosis	Endometrium-Diseased	Endometrium-Endometriosis
+Hs_endometrium_26Y_endometriosis.rpEMS1	Endometrium biopsy	Endometrium	Endometrium	Diseased	Endometriosis	?	26	Female	?	Endometrium-Diseased	Endometrium-Endometriosis	Endometrium-Diseased	Endometrium-Endometriosis
+Hs_endometrium_28Y_endometriosis.rpEMS4	Endometrium biopsy	Endometrium	Endometrium	Diseased	Endometriosis	?	28	Female	?	Endometrium-Diseased	Endometrium-Endometriosis	Endometrium-Diseased	Endometrium-Endometriosis
+Hs_endometrium_29Y_endometriosis.rpEMS5	Endometrium biopsy	Endometrium	Endometrium	Diseased	Endometriosis	?	29	Female	?	Endometrium-Diseased	Endometrium-Endometriosis	Endometrium-Diseased	Endometrium-Endometriosis
+Hs_endometrium_30Y_endometriosis.rpEMS2	Endometrium biopsy	Endometrium	Endometrium	Diseased	Endometriosis	?	30	Female	?	Endometrium-Diseased	Endometrium-Endometriosis	Endometrium-Diseased	Endometrium-Endometriosis
+Hs_endometrium_33Y_endometriosis.rpEMS6	Endometrium biopsy	Endometrium	Endometrium	Diseased	Endometriosis	?	33	Female	?	Endometrium-Diseased	Endometrium-Endometriosis	Endometrium-Diseased	Endometrium-Endometriosis
+Hs_endometrium_34Y.rpN5	Endometrium biopsy	Endometrium	Endometrium	Normal	Healthy	?	34	Female	NA	Endometrium-Normal	Endometrium-Healthy	Endometrium-Normal	Endometrium-Healthy
+Hs_endometrium_34Y.rpN6	Endometrium biopsy	Endometrium	Endometrium	Normal	Healthy	?	34	Female	NA	Endometrium-Normal	Endometrium-Healthy	Endometrium-Normal	Endometrium-Healthy
+Hs_endometrium_34Y.rpN7	Endometrium biopsy	Endometrium	Endometrium	Normal	Healthy	?	34	Female	NA	Endometrium-Normal	Endometrium-Healthy	Endometrium-Normal	Endometrium-Healthy
+Hs_endometrium_earlySec_23Y.rp53.v3	Endometrium biopsy	Endometrium	Endometrium	Normal	Healthy	?	23	Female	NA	Endometrium-Normal	Endometrium-Healthy	Endometrium-Normal	Endometrium-Healthy
+Hs_endometrium_earlySec_30Y.rp44.v3	Endometrium biopsy	Endometrium	Endometrium	Normal	Healthy	?	30	Female	NA	Endometrium-Normal	Endometrium-Healthy	Endometrium-Normal	Endometrium-Healthy
+Hs_endometrium_earlySec_37Y.rp50.v3	Endometrium biopsy	Endometrium	Endometrium	Normal	Healthy	?	37	Female	NA	Endometrium-Normal	Endometrium-Healthy	Endometrium-Normal	Endometrium-Healthy
+Hs_endometrium_earlySec_37Y.rp51.v3	Endometrium biopsy	Endometrium	Endometrium	Normal	Healthy	?	37	Female	NA	Endometrium-Normal	Endometrium-Healthy	Endometrium-Normal	Endometrium-Healthy
+Hs_endometrium_lateSec_28Y.rp75.v3	Endometrium biopsy	Endometrium	Endometrium	Normal	Healthy	?	28	Female	NA	Endometrium-Normal	Endometrium-Healthy	Endometrium-Normal	Endometrium-Healthy
+Hs_endometrium_lateSec_31Y.rp88.v3	Endometrium biopsy	Endometrium	Endometrium	Normal	Healthy	?	31	Female	NA	Endometrium-Normal	Endometrium-Healthy	Endometrium-Normal	Endometrium-Healthy
+Hs_endometrium_lateSec_32Y.rp66.v3	Endometrium biopsy	Endometrium	Endometrium	Normal	Healthy	?	32	Female	NA	Endometrium-Normal	Endometrium-Healthy	Endometrium-Normal	Endometrium-Healthy
+Hs_endometrium_midSec_24Y.rp55.v3	Endometrium biopsy	Endometrium	Endometrium	Normal	Healthy	?	24	Female	NA	Endometrium-Normal	Endometrium-Healthy	Endometrium-Normal	Endometrium-Healthy
+Hs_endometrium_midSec_33Y.rp52.v3	Endometrium biopsy	Endometrium	Endometrium	Normal	Healthy	?	33	Female	NA	Endometrium-Normal	Endometrium-Healthy	Endometrium-Normal	Endometrium-Healthy
+Hs_endometrium_midSec_38Y.rp57.v3	Endometrium biopsy	Endometrium	Endometrium	Normal	Healthy	?	38	Female	NA	Endometrium-Normal	Endometrium-Healthy	Endometrium-Normal	Endometrium-Healthy
+Hs_endometrium_midSec_41Y.rp87.v3	Endometrium biopsy	Endometrium	Endometrium	Normal	Healthy	?	41	Female	NA	Endometrium-Normal	Endometrium-Healthy	Endometrium-Normal	Endometrium-Healthy
+Hs_endometrium_old.rp1	Endometrium biopsy	Endometrium	Endometrium	Normal	Healthy	?	45	Female	?	Endometrium-Normal	Endometrium-Healthy	Endometrium-Normal	Endometrium-Healthy
+Hs_endometrium_old.rp2	Endometrium biopsy	Endometrium	Endometrium	Normal	Healthy	?	45	Female	?	Endometrium-Normal	Endometrium-Healthy	Endometrium-Normal	Endometrium-Healthy
+Hs_endometrium_young.rp1	Endometrium biopsy	Endometrium	Endometrium	Normal	Healthy	?	35	Female	?	Endometrium-Normal	Endometrium-Healthy	Endometrium-Normal	Endometrium-Healthy
+Hs_scr_endometrium_AMA_pro_pro.rp17.fixed	Endometrium biopsy	Endometrium	Endometrium	Normal	Healthy	?	45	Female	?	Endometrium-Normal	Endometrium-Healthy	Endometrium-Normal	Endometrium-Healthy
+Hs_scr_endometrium_YMA_pro_pro.rp15	Endometrium biopsy	Endometrium	Endometrium	Normal	Healthy	?	30	Female	?	Endometrium-Normal	Endometrium-Healthy	Endometrium-Normal	Endometrium-Healthy
+Hs_scr_endometrium_YMA_pro_pro.rp2	Endometrium biopsy	Endometrium	Endometrium	Normal	Healthy	?	30	Female	?	Endometrium-Normal	Endometrium-Healthy	Endometrium-Normal	Endometrium-Healthy
+Hs_scr_endometrium_YMA_pro_pro.rp5	Endometrium biopsy	Endometrium	Endometrium	Normal	Healthy	?	30	Female	?	Endometrium-Normal	Endometrium-Healthy	Endometrium-Normal	Endometrium-Healthy
+Hs_scr_endometrium_YMA_pro_pro.rp8	Endometrium biopsy	Endometrium	Endometrium	Normal	Healthy	?	30	Female	?	Endometrium-Normal	Endometrium-Healthy	Endometrium-Normal	Endometrium-Healthy
+Hs_scr_endometrium_YMA_pro_proEarly.rp6	Endometrium biopsy	Endometrium	Endometrium	Normal	Healthy	?	30	Female	?	Endometrium-Normal	Endometrium-Healthy	Endometrium-Normal	Endometrium-Healthy
+Hs_scr_endometrium_YMA_pro_proEarly.rp7	Endometrium biopsy	Endometrium	Endometrium	Normal	Healthy	?	30	Female	?	Endometrium-Normal	Endometrium-Healthy	Endometrium-Normal	Endometrium-Healthy
+Hs_scr_endometrium_YMA_sec_secEarly.rp10	Endometrium biopsy	Endometrium	Endometrium	Normal	Healthy	?	30	Female	?	Endometrium-Normal	Endometrium-Healthy	Endometrium-Normal	Endometrium-Healthy
+Hs_scr_endometrium_YMA_sec_secEarly.rp16	Endometrium biopsy	Endometrium	Endometrium	Normal	Healthy	?	30	Female	?	Endometrium-Normal	Endometrium-Healthy	Endometrium-Normal	Endometrium-Healthy
+Hs_scr_endometrium_YMA_sec_secEarly.rp9	Endometrium biopsy	Endometrium	Endometrium	Normal	Healthy	?	30	Female	?	Endometrium-Normal	Endometrium-Healthy	Endometrium-Normal	Endometrium-Healthy
+Hs_scr_endometrium_YMA_sec_secEarlyMid.rp1	Endometrium biopsy	Endometrium	Endometrium	Normal	Healthy	?	30	Female	?	Endometrium-Normal	Endometrium-Healthy	Endometrium-Normal	Endometrium-Healthy
+Hs_scr_endometrium_YMA_sec_secEarlyMid.rp11	Endometrium biopsy	Endometrium	Endometrium	Normal	Healthy	?	30	Female	?	Endometrium-Normal	Endometrium-Healthy	Endometrium-Normal	Endometrium-Healthy
+Hs_scr_endometrium_YMA_sec_secEarlyMid.rp12	Endometrium biopsy	Endometrium	Endometrium	Normal	Healthy	?	30	Female	?	Endometrium-Normal	Endometrium-Healthy	Endometrium-Normal	Endometrium-Healthy
+Hs_scr_endometrium_YMA_sec_secEarlyMid.rp13	Endometrium biopsy	Endometrium	Endometrium	Normal	Healthy	?	30	Female	?	Endometrium-Normal	Endometrium-Healthy	Endometrium-Normal	Endometrium-Healthy
+Hs_scr_endometrium_YMA_sec_secEarlyMid.rp3	Endometrium biopsy	Endometrium	Endometrium	Normal	Healthy	?	30	Female	?	Endometrium-Normal	Endometrium-Healthy	Endometrium-Normal	Endometrium-Healthy
+Hs_scr_endometrium_YMA_sec_secLate.rp1	Endometrium biopsy	Endometrium	Endometrium	Normal	Healthy	?	30	Female	?	Endometrium-Normal	Endometrium-Healthy	Endometrium-Normal	Endometrium-Healthy
+Hs_scr_endometrium_YMA_sec_secMid.rp14	Endometrium biopsy	Endometrium	Endometrium	Normal	Healthy	?	30	Female	?	Endometrium-Normal	Endometrium-Healthy	Endometrium-Normal	Endometrium-Healthy
+Hs_scr_endometrium_YMA_sec_secMid.rp4	Endometrium biopsy	Endometrium	Endometrium	Normal	Healthy	?	30	Female	?	Endometrium-Normal	Endometrium-Healthy	Endometrium-Normal	Endometrium-Healthy
+Hs_scr_RPE_12PCW.rp1	RPE	Eye	Eye	Normal	Healthy	?	?	?	?	Eye-Normal	Eye-Healthy	Eye-Normal	Eye-Healthy
+Hs_scr_RPE_16PCW.rp1	RPE	Eye	Eye	Normal	Healthy	?	?	?	?	Eye-Normal	Eye-Healthy	Eye-Normal	Eye-Healthy
+Hs_scr_RPE_20PCW.rp1	RPE	Eye	Eye	Normal	Healthy	?	?	?	?	Eye-Normal	Eye-Healthy	Eye-Normal	Eye-Healthy
+Hs_scr_RPE_21PCW.rp1	RPE	Eye	Eye	Normal	Healthy	?	?	?	?	Eye-Normal	Eye-Healthy	Eye-Normal	Eye-Healthy
+Hs_scr_RPE_AMD_Macula.rp1	RPE	Eye	Eye	Normal	Healthy	?	?	?	?	Eye-Normal	Eye-Healthy	Eye-Normal	Eye-Healthy
+Hs_scr_RPE_AMD_peripheral.rp1	RPE	Eye	Eye	Normal	Healthy	?	?	?	?	Eye-Normal	Eye-Healthy	Eye-Normal	Eye-Healthy
+Hs_scr_RPE_Adult.rp1	RPE	Eye	Eye	Normal	Healthy	?	?	?	?	Eye-Normal	Eye-Healthy	Eye-Normal	Eye-Healthy
+Hs_scr_RPE_Adult.rp2	RPE	Eye	Eye	Normal	Healthy	?	?	?	?	Eye-Normal	Eye-Healthy	Eye-Normal	Eye-Healthy
+Hs_scr_RPE_Adult.rp3	RPE	Eye	Eye	Normal	Healthy	?	?	?	?	Eye-Normal	Eye-Healthy	Eye-Normal	Eye-Healthy
+Hs_scr_RPE_Adult.rp4	RPE	Eye	Eye	Normal	Healthy	?	?	?	?	Eye-Normal	Eye-Healthy	Eye-Normal	Eye-Healthy
+Hs_scr_RPE_Adult.rp5	RPE	Eye	Eye	Normal	Healthy	?	?	?	?	Eye-Normal	Eye-Healthy	Eye-Normal	Eye-Healthy
+Hs_scr_RPE_Ctrl_Macula.rp1	RPE	Eye	Eye	Normal	Healthy	?	?	?	?	Eye-Normal	Eye-Healthy	Eye-Normal	Eye-Healthy
+Hs_scr_RPE_Ctrl_Peripheral.rp1	RPE	Eye	Eye	Normal	Healthy	?	?	?	?	Eye-Normal	Eye-Healthy	Eye-Normal	Eye-Healthy
+Hs_scr_fRPE.rp1	RPE	Eye	Eye	Normal	Healthy	?	?	?	?	Eye-Normal	Eye-Healthy	Eye-Normal	Eye-Healthy
+Hs_scr_fRPE.rp2	RPE	Eye	Eye	Normal	Healthy	?	?	?	?	Eye-Normal	Eye-Healthy	Eye-Normal	Eye-Healthy
+Hs_scr_iPSC.rp1	RPE	Eye	Eye	Normal	Healthy	?	?	?	?	Eye-Normal	Eye-Healthy	Eye-Normal	Eye-Healthy
+Hs_scr_iRPE.rp1	RPE	Eye	Eye	Normal	Healthy	?	?	?	?	Eye-Normal	Eye-Healthy	Eye-Normal	Eye-Healthy
+Hs_CBTM-361B_AX_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Apex)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Apex)-Normal	Heart (Apex)-Healthy
+Hs_CBTM-361B_LA_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Left Atrium)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Left Atrium)-Normal	Heart (Left Atrium)-Healthy
+Hs_CBTM-361B_LV_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Left Ventricle)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Left Ventricle)-Normal	Heart (Left Ventricle)-Healthy
+Hs_CBTM-361B_LV_nuclei_2.rp1	Heart post-mortem sample	Heart	Heart (Left Ventricle)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Left Ventricle)-Normal	Heart (Left Ventricle)-Healthy
+Hs_CBTM-361B_RV_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Right Ventricle)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Right Ventricle)-Normal	Heart (Right Ventricle)-Healthy
+Hs_CBTM-362C_AX_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Apex)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Apex)-Normal	Heart (Apex)-Healthy
+Hs_CBTM-362C_AX_nuclei_2.rp1	Heart post-mortem sample	Heart	Heart (Apex)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Apex)-Normal	Heart (Apex)-Healthy
+Hs_CBTM-362C_LA_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Left Atrium)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Left Atrium)-Normal	Heart (Left Atrium)-Healthy
+Hs_CBTM-362C_LA_nuclei_2.rp1	Heart post-mortem sample	Heart	Heart (Left Atrium)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Left Atrium)-Normal	Heart (Left Atrium)-Healthy
+Hs_CBTM-362C_LV_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Left Ventricle)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Left Ventricle)-Normal	Heart (Left Ventricle)-Healthy
+Hs_CBTM-362C_LV_nuclei_2.rp1	Heart post-mortem sample	Heart	Heart (Left Ventricle)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Left Ventricle)-Normal	Heart (Left Ventricle)-Healthy
+Hs_CBTM-362C_RA_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Right Atrium)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Right Atrium)-Normal	Heart (Right Atrium)-Healthy
+Hs_CBTM-362C_RA_nuclei_2.rp1	Heart post-mortem sample	Heart	Heart (Right Atrium)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Right Atrium)-Normal	Heart (Right Atrium)-Healthy
+Hs_CBTM-362C_RV_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Right Ventricle)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Right Ventricle)-Normal	Heart (Right Ventricle)-Healthy
+Hs_CBTM-362C_RV_nuclei_2.rp1	Heart post-mortem sample	Heart	Heart (Right Ventricle)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Right Ventricle)-Normal	Heart (Right Ventricle)-Healthy
+Hs_CBTM-362C_SP_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Septum)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Septum)-Normal	Heart (Septum)-Healthy
+Hs_CBTM-364B_AX_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Apex)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Apex)-Normal	Heart (Apex)-Healthy
+Hs_CBTM-364B_LA_cells.rp1	Heart post-mortem sample	Heart	Heart (Left Atrium)	Normal	Healthy	scRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Left Atrium)-Normal	Heart (Left Atrium)-Healthy
+Hs_CBTM-364B_LA_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Left Atrium)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Left Atrium)-Normal	Heart (Left Atrium)-Healthy
+Hs_CBTM-364B_LA_nuclei_2.rp1	Heart post-mortem sample	Heart	Heart (Left Atrium)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Left Atrium)-Normal	Heart (Left Atrium)-Healthy
+Hs_CBTM-364B_LV_cells.rp1	Heart post-mortem sample	Heart	Heart (Left Ventricle)	Normal	Healthy	scRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Left Ventricle)-Normal	Heart (Left Ventricle)-Healthy
+Hs_CBTM-364B_LV_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Left Ventricle)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Left Ventricle)-Normal	Heart (Left Ventricle)-Healthy
+Hs_CBTM-364B_LV_nuclei_3.rp1	Heart post-mortem sample	Heart	Heart (Left Ventricle)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Left Ventricle)-Normal	Heart (Left Ventricle)-Healthy
+Hs_CBTM-364B_RA_nuclei_2.rp1	Heart post-mortem sample	Heart	Heart (Right Atrium)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Right Atrium)-Normal	Heart (Right Atrium)-Healthy
+Hs_CBTM-364B_RV_cells.rp1	Heart post-mortem sample	Heart	Heart (Right Ventricle)	Normal	Healthy	scRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Right Ventricle)-Normal	Heart (Right Ventricle)-Healthy
+Hs_CBTM-364B_RV_nuclei_2.rp1	Heart post-mortem sample	Heart	Heart (Right Ventricle)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Right Ventricle)-Normal	Heart (Right Ventricle)-Healthy
+Hs_CBTM-364B_SP_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Septum)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Septum)-Normal	Heart (Septum)-Healthy
+Hs_CBTM-386C_AX_cells.rp1	Heart post-mortem sample	Heart	Heart (Apex)	Normal	Healthy	scRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Apex)-Normal	Heart (Apex)-Healthy
+Hs_CBTM-386C_AX_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Apex)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Apex)-Normal	Heart (Apex)-Healthy
+Hs_CBTM-386C_LA_cells.rp1	Heart post-mortem sample	Heart	Heart (Left Atrium)	Normal	Healthy	scRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Left Atrium)-Normal	Heart (Left Atrium)-Healthy
+Hs_CBTM-386C_LV_cells.rp1	Heart post-mortem sample	Heart	Heart (Left Ventricle)	Normal	Healthy	scRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Left Ventricle)-Normal	Heart (Left Ventricle)-Healthy
+Hs_CBTM-386C_RA_cells.rp1	Heart post-mortem sample	Heart	Heart (Right Atrium)	Normal	Healthy	scRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Right Atrium)-Normal	Heart (Right Atrium)-Healthy
+Hs_CBTM-386C_RA_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Right Atrium)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Right Atrium)-Normal	Heart (Right Atrium)-Healthy
+Hs_CBTM-386C_RV_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Right Ventricle)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Right Ventricle)-Normal	Heart (Right Ventricle)-Healthy
+Hs_CBTM-386C_SP_cells.rp1	Heart post-mortem sample	Heart	Heart (Septum)	Normal	Healthy	scRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Septum)-Normal	Heart (Septum)-Healthy
+Hs_CBTM-390C_AX_cells.rp1	Heart post-mortem sample	Heart	Heart (Apex)	Normal	Healthy	scRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Apex)-Normal	Heart (Apex)-Healthy
+Hs_CBTM-390C_AX_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Apex)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Apex)-Normal	Heart (Apex)-Healthy
+Hs_CBTM-390C_LA_cells.rp1	Heart post-mortem sample	Heart	Heart (Left Atrium)	Normal	Healthy	scRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Left Atrium)-Normal	Heart (Left Atrium)-Healthy
+Hs_CBTM-390C_LA_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Left Atrium)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Left Atrium)-Normal	Heart (Left Atrium)-Healthy
+Hs_CBTM-390C_LV_cells.rp1	Heart post-mortem sample	Heart	Heart (Left Ventricle)	Normal	Healthy	scRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Left Ventricle)-Normal	Heart (Left Ventricle)-Healthy
+Hs_CBTM-390C_LV_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Left Ventricle)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Left Ventricle)-Normal	Heart (Left Ventricle)-Healthy
+Hs_CBTM-390C_RA_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Right Atrium)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Right Atrium)-Normal	Heart (Right Atrium)-Healthy
+Hs_CBTM-390C_RV_cells.rp1	Heart post-mortem sample	Heart	Heart (Right Ventricle)	Normal	Healthy	scRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Right Ventricle)-Normal	Heart (Right Ventricle)-Healthy
+Hs_CBTM-390C_RV_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Right Ventricle)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Right Ventricle)-Normal	Heart (Right Ventricle)-Healthy
+Hs_CBTM-390C_SP_cells.rp1	Heart post-mortem sample	Heart	Heart (Septum)	Normal	Healthy	scRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Septum)-Normal	Heart (Septum)-Healthy
+Hs_CBTM-417C_AX_cd45_pos.rp1	Heart post-mortem sample	Heart	Heart (Apex) CD45+	Normal	Healthy	?	?	?	?	Heart-Normal	Heart-Healthy	Heart (Apex) CD45+-Normal	Heart (Apex) CD45+-Healthy
+Hs_CBTM-417C_AX_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Apex)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Apex)-Normal	Heart (Apex)-Healthy
+Hs_CBTM-417C_LA_cd45_pos.rp1	Heart post-mortem sample	Heart	Heart (Left Atrium) CD45+	Normal	Healthy	?	?	?	?	Heart-Normal	Heart-Healthy	Heart (Left Atrium) CD45+-Normal	Heart (Left Atrium) CD45+-Healthy
+Hs_CBTM-417C_LA_cells.rp1	Heart post-mortem sample	Heart	Heart (Left Atrium)	Normal	Healthy	scRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Left Atrium)-Normal	Heart (Left Atrium)-Healthy
+Hs_CBTM-417C_LA_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Left Atrium)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Left Atrium)-Normal	Heart (Left Atrium)-Healthy
+Hs_CBTM-417C_LV_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Left Ventricle)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Left Ventricle)-Normal	Heart (Left Ventricle)-Healthy
+Hs_CBTM-417C_RA_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Right Atrium)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Right Atrium)-Normal	Heart (Right Atrium)-Healthy
+Hs_CBTM-417C_RV_cd45_pos.rp1	Heart post-mortem sample	Heart	Heart (Right Ventricle) CD45+	Normal	Healthy	?	?	?	?	Heart-Normal	Heart-Healthy	Heart (Right Ventricle) CD45+-Normal	Heart (Right Ventricle) CD45+-Healthy
+Hs_CBTM-417C_RV_cells.rp1	Heart post-mortem sample	Heart	Heart (Right Ventricle)	Normal	Healthy	scRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Right Ventricle)-Normal	Heart (Right Ventricle)-Healthy
+Hs_CBTM-417C_RV_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Right Ventricle)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Right Ventricle)-Normal	Heart (Right Ventricle)-Healthy
+Hs_CBTM-417C_SP_cd45_pos.rp1	Heart post-mortem sample	Heart	Heart (Septum) CD45+	Normal	Healthy	?	?	?	?	Heart-Normal	Heart-Healthy	Heart (Septum) CD45+-Normal	Heart (Septum) CD45+-Healthy
+Hs_CBTM-417C_SP_cells.rp1	Heart post-mortem sample	Heart	Heart (Septum)	Normal	Healthy	scRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Septum)-Normal	Heart (Septum)-Healthy
+Hs_CBTM-423C_AX_cd45_pos.rp1	Heart post-mortem sample	Heart	Heart (Apex) CD45+	Normal	Healthy	?	?	?	?	Heart-Normal	Heart-Healthy	Heart (Apex) CD45+-Normal	Heart (Apex) CD45+-Healthy
+Hs_CBTM-423C_AX_cells.rp1	Heart post-mortem sample	Heart	Heart (Apex)	Normal	Healthy	scRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Apex)-Normal	Heart (Apex)-Healthy
+Hs_CBTM-423C_AX_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Apex)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Apex)-Normal	Heart (Apex)-Healthy
+Hs_CBTM-423C_LA_cd45_pos.rp1	Heart post-mortem sample	Heart	Heart (Left Atrium) CD45+	Normal	Healthy	?	?	?	?	Heart-Normal	Heart-Healthy	Heart (Left Atrium) CD45+-Normal	Heart (Left Atrium) CD45+-Healthy
+Hs_CBTM-423C_LA_cells.rp1	Heart post-mortem sample	Heart	Heart (Left Atrium)	Normal	Healthy	scRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Left Atrium)-Normal	Heart (Left Atrium)-Healthy
+Hs_CBTM-423C_LV_cells.rp1	Heart post-mortem sample	Heart	Heart (Left Ventricle)	Normal	Healthy	scRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Left Ventricle)-Normal	Heart (Left Ventricle)-Healthy
+Hs_CBTM-423C_RA_cd45_pos.rp1	Heart post-mortem sample	Heart	Heart (Right Atrium) CD45+	Normal	Healthy	?	?	?	?	Heart-Normal	Heart-Healthy	Heart (Right Atrium) CD45+-Normal	Heart (Right Atrium) CD45+-Healthy
+Hs_CBTM-423C_RA_cells.rp1	Heart post-mortem sample	Heart	Heart (Right Atrium)	Normal	Healthy	scRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Right Atrium)-Normal	Heart (Right Atrium)-Healthy
+Hs_CBTM-423C_RA_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Right Atrium)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Right Atrium)-Normal	Heart (Right Atrium)-Healthy
+Hs_CBTM-423C_RV_cd45_pos.rp1	Heart post-mortem sample	Heart	Heart (Right Ventricle) CD45+	Normal	Healthy	?	?	?	?	Heart-Normal	Heart-Healthy	Heart (Right Ventricle) CD45+-Normal	Heart (Right Ventricle) CD45+-Healthy
+Hs_CBTM-423C_RV_cells.rp1	Heart post-mortem sample	Heart	Heart (Right Ventricle)	Normal	Healthy	scRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Right Ventricle)-Normal	Heart (Right Ventricle)-Healthy
+Hs_CBTM-423C_SP_cd45_pos.rp1	Heart post-mortem sample	Heart	Heart (Septum) CD45+	Normal	Healthy	?	?	?	?	Heart-Normal	Heart-Healthy	Heart (Septum) CD45+-Normal	Heart (Septum) CD45+-Healthy
+Hs_CBTM-423C_SP_cells.rp1	Heart post-mortem sample	Heart	Heart (Septum)	Normal	Healthy	scRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Septum)-Normal	Heart (Septum)-Healthy
+Hs_CBTM-473C_AX_cd45_pos.rp1	Heart post-mortem sample	Heart	Heart (Apex) CD45+	Normal	Healthy	?	?	?	?	Heart-Normal	Heart-Healthy	Heart (Apex) CD45+-Normal	Heart (Apex) CD45+-Healthy
+Hs_CBTM-473C_AX_cells.rp1	Heart post-mortem sample	Heart	Heart (Apex)	Normal	Healthy	scRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Apex)-Normal	Heart (Apex)-Healthy
+Hs_CBTM-473C_AX_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Apex)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Apex)-Normal	Heart (Apex)-Healthy
+Hs_CBTM-473C_LA_cd45_pos.rp1	Heart post-mortem sample	Heart	Heart (Left Atrium) CD45+	Normal	Healthy	?	?	?	?	Heart-Normal	Heart-Healthy	Heart (Left Atrium) CD45+-Normal	Heart (Left Atrium) CD45+-Healthy
+Hs_CBTM-473C_LA_cells.rp1	Heart post-mortem sample	Heart	Heart (Left Atrium)	Normal	Healthy	scRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Left Atrium)-Normal	Heart (Left Atrium)-Healthy
+Hs_CBTM-473C_LA_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Left Atrium)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Left Atrium)-Normal	Heart (Left Atrium)-Healthy
+Hs_CBTM-473C_LV_cd45_pos.rp1	Heart post-mortem sample	Heart	Heart (Left Ventricle) CD45+	Normal	Healthy	?	?	?	?	Heart-Normal	Heart-Healthy	Heart (Left Ventricle) CD45+-Normal	Heart (Left Ventricle) CD45+-Healthy
+Hs_CBTM-473C_LV_cells.rp1	Heart post-mortem sample	Heart	Heart (Left Ventricle)	Normal	Healthy	scRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Left Ventricle)-Normal	Heart (Left Ventricle)-Healthy
+Hs_CBTM-473C_LV_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Left Ventricle)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Left Ventricle)-Normal	Heart (Left Ventricle)-Healthy
+Hs_CBTM-473C_RA_cd45_pos.rp1	Heart post-mortem sample	Heart	Heart (Right Atrium) CD45+	Normal	Healthy	?	?	?	?	Heart-Normal	Heart-Healthy	Heart (Right Atrium) CD45+-Normal	Heart (Right Atrium) CD45+-Healthy
+Hs_CBTM-473C_RA_cells.rp1	Heart post-mortem sample	Heart	Heart (Right Atrium)	Normal	Healthy	scRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Right Atrium)-Normal	Heart (Right Atrium)-Healthy
+Hs_CBTM-473C_RA_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Right Atrium)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Right Atrium)-Normal	Heart (Right Atrium)-Healthy
+Hs_CBTM-473C_RV_cd45_pos.rp1	Heart post-mortem sample	Heart	Heart (Right Ventricle) CD45+	Normal	Healthy	?	?	?	?	Heart-Normal	Heart-Healthy	Heart (Right Ventricle) CD45+-Normal	Heart (Right Ventricle) CD45+-Healthy
+Hs_CBTM-473C_RV_cells.rp1	Heart post-mortem sample	Heart	Heart (Right Ventricle)	Normal	Healthy	scRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Right Ventricle)-Normal	Heart (Right Ventricle)-Healthy
+Hs_CBTM-473C_RV_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Right Ventricle)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Right Ventricle)-Normal	Heart (Right Ventricle)-Healthy
+Hs_CBTM-473C_SP_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Septum)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Septum)-Normal	Heart (Septum)-Healthy
+Hs_H0015_AX_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Apex)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Apex)-Normal	Heart (Apex)-Healthy
+Hs_H0015_LA_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Left Atrium)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Left Atrium)-Normal	Heart (Left Atrium)-Healthy
+Hs_H0015_LV_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Left Ventricle)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Left Ventricle)-Normal	Heart (Left Ventricle)-Healthy
+Hs_H0015_RA_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Right Atrium)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Right Atrium)-Normal	Heart (Right Atrium)-Healthy
+Hs_H0015_RV_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Right Ventricle)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Right Ventricle)-Normal	Heart (Right Ventricle)-Healthy
+Hs_H0015_SP_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Septum)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Septum)-Normal	Heart (Septum)-Healthy
+Hs_H0020_AX_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Apex)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Apex)-Normal	Heart (Apex)-Healthy
+Hs_H0020_LV_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Left Ventricle)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Left Ventricle)-Normal	Heart (Left Ventricle)-Healthy
+Hs_H0020_RA_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Right Atrium)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Right Atrium)-Normal	Heart (Right Atrium)-Healthy
+Hs_H0020_RV_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Right Ventricle)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Right Ventricle)-Normal	Heart (Right Ventricle)-Healthy
+Hs_H0025_AX_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Apex)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Apex)-Normal	Heart (Apex)-Healthy
+Hs_H0025_LA_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Left Atrium)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Left Atrium)-Normal	Heart (Left Atrium)-Healthy
+Hs_H0025_LV_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Left Ventricle)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Left Ventricle)-Normal	Heart (Left Ventricle)-Healthy
+Hs_H0025_RA_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Right Atrium)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Right Atrium)-Normal	Heart (Right Atrium)-Healthy
+Hs_H0025_RV_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Right Ventricle)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Right Ventricle)-Normal	Heart (Right Ventricle)-Healthy
+Hs_H0026_RV_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Right Ventricle)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Right Ventricle)-Normal	Heart (Right Ventricle)-Healthy
+Hs_H0026_SP_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Septum)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Septum)-Normal	Heart (Septum)-Healthy
+Hs_H0035_RV_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Right Ventricle)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Right Ventricle)-Normal	Heart (Right Ventricle)-Healthy
+Hs_H0035_SP_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Septum)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Septum)-Normal	Heart (Septum)-Healthy
+Hs_H0037_LA_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Left Atrium)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Left Atrium)-Normal	Heart (Left Atrium)-Healthy
+Hs_H0037_LV_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Left Ventricle)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Left Ventricle)-Normal	Heart (Left Ventricle)-Healthy
+Hs_H0037_RA_nuclei.rp1	Heart post-mortem sample	Heart	Heart (Right Atrium)	Normal	Healthy	snRNA-seq	?	?	?	Heart-Normal	Heart-Healthy	Heart (Right Atrium)-Normal	Heart (Right Atrium)-Healthy
+Hs_liver_fibrosisF2_45F.rp33	Liver biopsy	Liver	Liver	Diseased	Fibrosis	snRNA-seq	45	Female	NA	Liver-Diseased	Liver-Fibrosis	Liver-Diseased	Liver-Fibrosis
+Hs_liver_fibrosisF3_65M.rp34	Liver biopsy	Liver	Liver	Diseased	Fibrosis	snRNA-seq	65	Male	NA	Liver-Diseased	Liver-Fibrosis	Liver-Diseased	Liver-Fibrosis
+Hs_liver_fibrosisF4_55M.rp32	Liver biopsy	Liver	Liver	Diseased	Fibrosis	snRNA-seq	55	Male	NA	Liver-Diseased	Liver-Fibrosis	Liver-Diseased	Liver-Fibrosis
+Hs_liver_healthy_25F.rp23	Liver biopsy	Liver	Liver	Normal	Healthy	snRNA-seq	25	Female	NA	Liver-Normal	Liver-Healthy	Liver-Normal	Liver-Healthy
+Hs_liver_healthy_25F.rp24	Liver biopsy	Liver	Liver	Normal	Healthy	snRNA-seq	25	Female	NA	Liver-Normal	Liver-Healthy	Liver-Normal	Liver-Healthy
+Hs_liver_healthy_25F.rp30	Liver biopsy	Liver	Liver	Normal	Healthy	snRNA-seq	25	Female	NA	Liver-Normal	Liver-Healthy	Liver-Normal	Liver-Healthy
+Hs_liver_healthy_25F.rp39	Liver biopsy	Liver	Liver	Normal	Healthy	snRNA-seq	25	Female	NA	Liver-Normal	Liver-Healthy	Liver-Normal	Liver-Healthy
+Hs_liver_healthy_25M.rp40	Liver biopsy	Liver	Liver	Normal	Healthy	snRNA-seq	25	Male	NA	Liver-Normal	Liver-Healthy	Liver-Normal	Liver-Healthy
+Hs_liver_healthy_25M.rp8	Liver biopsy	Liver	Liver	Normal	Healthy	snRNA-seq	25	Male	NA	Liver-Normal	Liver-Healthy	Liver-Normal	Liver-Healthy
+Hs_liver_healthy_35F.rp25	Liver biopsy	Liver	Liver	Normal	Healthy	snRNA-seq	35	Female	NA	Liver-Normal	Liver-Healthy	Liver-Normal	Liver-Healthy
+Hs_liver_healthy_35M.rp17	Liver biopsy	Liver	Liver	Normal	Healthy	snRNA-seq	35	Male	NA	Liver-Normal	Liver-Healthy	Liver-Normal	Liver-Healthy
+Hs_liver_healthy_35M.rp36	Liver biopsy	Liver	Liver	Normal	Healthy	snRNA-seq	35	Male	NA	Liver-Normal	Liver-Healthy	Liver-Normal	Liver-Healthy
+Hs_liver_healthy_45F.rp26	Liver biopsy	Liver	Liver	Normal	Healthy	snRNA-seq	45	Female	NA	Liver-Normal	Liver-Healthy	Liver-Normal	Liver-Healthy
+Hs_liver_healthy_45F.rp31	Liver biopsy	Liver	Liver	Normal	Healthy	snRNA-seq	45	Female	NA	Liver-Normal	Liver-Healthy	Liver-Normal	Liver-Healthy
+Hs_liver_healthy_45F.rp6	Liver biopsy	Liver	Liver	Normal	Healthy	snRNA-seq	45	Female	NA	Liver-Normal	Liver-Healthy	Liver-Normal	Liver-Healthy
+Hs_liver_healthy_45F.rp7	Liver biopsy	Liver	Liver	Normal	Healthy	snRNA-seq	45	Female	NA	Liver-Normal	Liver-Healthy	Liver-Normal	Liver-Healthy
+Hs_liver_healthy_45M.rp9	Liver biopsy	Liver	Liver	Normal	Healthy	snRNA-seq	45	Male	NA	Liver-Normal	Liver-Healthy	Liver-Normal	Liver-Healthy
+Hs_liver_healthy_55F.rp13	Liver biopsy	Liver	Liver	Normal	Healthy	snRNA-seq	55	Female	NA	Liver-Normal	Liver-Healthy	Liver-Normal	Liver-Healthy
+Hs_liver_healthy_55F.rp20	Liver biopsy	Liver	Liver	Normal	Healthy	snRNA-seq	55	Female	NA	Liver-Normal	Liver-Healthy	Liver-Normal	Liver-Healthy
+Hs_liver_healthy_55F.rp35	Liver biopsy	Liver	Liver	Normal	Healthy	snRNA-seq	55	Female	NA	Liver-Normal	Liver-Healthy	Liver-Normal	Liver-Healthy
+Hs_liver_healthy_55M.rp1	Liver biopsy	Liver	Liver	Normal	Healthy	snRNA-seq	55	Male	NA	Liver-Normal	Liver-Healthy	Liver-Normal	Liver-Healthy
+Hs_liver_healthy_55M.rp19	Liver biopsy	Liver	Liver	Normal	Healthy	snRNA-seq	55	Male	NA	Liver-Normal	Liver-Healthy	Liver-Normal	Liver-Healthy
+Hs_liver_healthy_55M.rp3	Liver biopsy	Liver	Liver	Normal	Healthy	snRNA-seq	55	Male	NA	Liver-Normal	Liver-Healthy	Liver-Normal	Liver-Healthy
+Hs_liver_healthy_55M.rp38	Liver biopsy	Liver	Liver	Normal	Healthy	snRNA-seq	55	Male	NA	Liver-Normal	Liver-Healthy	Liver-Normal	Liver-Healthy
+Hs_liver_healthy_65F.rp29	Liver biopsy	Liver	Liver	Normal	Healthy	snRNA-seq	65	Female	NA	Liver-Normal	Liver-Healthy	Liver-Normal	Liver-Healthy
+Hs_liver_healthy_65M.rp10	Liver biopsy	Liver	Liver	Normal	Healthy	snRNA-seq	65	Male	NA	Liver-Normal	Liver-Healthy	Liver-Normal	Liver-Healthy
+Hs_liver_healthy_65M.rp14	Liver biopsy	Liver	Liver	Normal	Healthy	snRNA-seq	65	Male	NA	Liver-Normal	Liver-Healthy	Liver-Normal	Liver-Healthy
+Hs_liver_healthy_65M.rp15	Liver biopsy	Liver	Liver	Normal	Healthy	snRNA-seq	65	Male	NA	Liver-Normal	Liver-Healthy	Liver-Normal	Liver-Healthy
+Hs_liver_healthy_65M.rp22	Liver biopsy	Liver	Liver	Normal	Healthy	snRNA-seq	65	Male	NA	Liver-Normal	Liver-Healthy	Liver-Normal	Liver-Healthy
+Hs_liver_healthy_65M.rp27	Liver biopsy	Liver	Liver	Normal	Healthy	snRNA-seq	65	Male	NA	Liver-Normal	Liver-Healthy	Liver-Normal	Liver-Healthy
+Hs_liver_healthy_65M.rp41	Liver biopsy	Liver	Liver	Normal	Healthy	snRNA-seq	65	Male	NA	Liver-Normal	Liver-Healthy	Liver-Normal	Liver-Healthy
+Hs_liver_healthy_65M.rp5	Liver biopsy	Liver	Liver	Normal	Healthy	snRNA-seq	65	Male	NA	Liver-Normal	Liver-Healthy	Liver-Normal	Liver-Healthy
+Hs_liver_healthy_75F.rp11	Liver biopsy	Liver	Liver	Normal	Healthy	snRNA-seq	75	Female	NA	Liver-Normal	Liver-Healthy	Liver-Normal	Liver-Healthy
+Hs_liver_healthy_75F.rp16	Liver biopsy	Liver	Liver	Normal	Healthy	snRNA-seq	75	Female	NA	Liver-Normal	Liver-Healthy	Liver-Normal	Liver-Healthy
+Hs_liver_healthy_75F.rp2	Liver biopsy	Liver	Liver	Normal	Healthy	snRNA-seq	75	Female	NA	Liver-Normal	Liver-Healthy	Liver-Normal	Liver-Healthy
+Hs_liver_healthy_75F.rp4	Liver biopsy	Liver	Liver	Normal	Healthy	snRNA-seq	75	Female	NA	Liver-Normal	Liver-Healthy	Liver-Normal	Liver-Healthy
+Hs_liver_healthy_75M.rp37	Liver biopsy	Liver	Liver	Normal	Healthy	snRNA-seq	75	Male	NA	Liver-Normal	Liver-Healthy	Liver-Normal	Liver-Healthy
+Hs_liver_healthy_85F.rp18	Liver biopsy	Liver	Liver	Normal	Healthy	snRNA-seq	85	Female	NA	Liver-Normal	Liver-Healthy	Liver-Normal	Liver-Healthy
+Hs_liver_healthy_85F.rp28	Liver biopsy	Liver	Liver	Normal	Healthy	snRNA-seq	85	Female	NA	Liver-Normal	Liver-Healthy	Liver-Normal	Liver-Healthy
+Hs_lung_all_IPF.rp1	Lung CD235a-	Lung	Lung	Diseased	IPF	sn	?	?	?	Lung-Diseased	Lung-IPF	Lung-Diseased	Lung-IPF
+Hs_lung_all_IPF.rp2	Lung CD235a-	Lung	Lung	Diseased	IPF	sn	?	?	?	Lung-Diseased	Lung-IPF	Lung-Diseased	Lung-IPF
+Hs_lung_all_IPF.rp3	Lung CD235a-	Lung	Lung	Diseased	IPF	sn	?	?	?	Lung-Diseased	Lung-IPF	Lung-Diseased	Lung-IPF
+Hs_lung_all_normal.rp1	Lung CD235a-	Lung	Lung	Normal	Healthy	sn	?	?	?	Lung-Normal	Lung-Healthy	Lung-Normal	Lung-Healthy
+Hs_lung_all_normal.rp2	Lung CD235a-	Lung	Lung	Normal	Healthy	sn	?	?	?	Lung-Normal	Lung-Healthy	Lung-Normal	Lung-Healthy
+Hs_lung_all_normal.rp3	Lung CD235a-	Lung	Lung	Normal	Healthy	sn	?	?	?	Lung-Normal	Lung-Healthy	Lung-Normal	Lung-Healthy
+Hs_lung_all_scleroderma.rp1	Lung CD235a-	Lung	Lung	Diseased	Scleroderma	sn	?	?	?	Lung-Diseased	Lung-Scleroderma	Lung-Diseased	Lung-Scleroderma
+Hs_lung_all_scleroderma.rp2	Lung CD235a-	Lung	Lung	Diseased	Scleroderma	sn	?	?	?	Lung-Diseased	Lung-Scleroderma	Lung-Diseased	Lung-Scleroderma
+Hs_lung_linsort_IPF.rp1	Lung CD31+ CD45+ EPCAM+ CD235a-	Lung	Lung	Diseased	IPF	sn	?	?	?	Lung-Diseased	Lung-IPF	Lung-Diseased	Lung-IPF
+Hs_lung_linsort_IPF.rp2	Lung CD31+ CD45+ EPCAM+ CD235a-	Lung	Lung	Diseased	IPF	sn	?	?	?	Lung-Diseased	Lung-IPF	Lung-Diseased	Lung-IPF
+Hs_lung_linsort_IPF.rp3	Lung CD31+ CD45+ EPCAM+ CD235a-	Lung	Lung	Diseased	IPF	sn	?	?	?	Lung-Diseased	Lung-IPF	Lung-Diseased	Lung-IPF
+Hs_lung_linsort_normal.rp1	Lung CD31+ CD45+ EPCAM+ CD235a-	Lung	Lung	Normal	Healthy	sn	?	?	?	Lung-Normal	Lung-Healthy	Lung-Normal	Lung-Healthy
+Hs_lung_linsort_normal.rp2	Lung CD31+ CD45+ EPCAM+ CD235a-	Lung	Lung	Normal	Healthy	sn	?	?	?	Lung-Normal	Lung-Healthy	Lung-Normal	Lung-Healthy
+Hs_lung_linsort_normal.rp3	Lung CD31+ CD45+ EPCAM+ CD235a-	Lung	Lung	Normal	Healthy	sn	?	?	?	Lung-Normal	Lung-Healthy	Lung-Normal	Lung-Healthy
+Hs_lung_linsort_scleroderma.rp1	Lung CD31+ CD45+ EPCAM+ CD235a-	Lung	Lung	Diseased	Scleroderma	sn	?	?	?	Lung-Diseased	Lung-Scleroderma	Lung-Diseased	Lung-Scleroderma
+Hs_lung_linsort_scleroderma.rp2	Lung CD31+ CD45+ EPCAM+ CD235a-	Lung	Lung	Diseased	Scleroderma	sn	?	?	?	Lung-Diseased	Lung-Scleroderma	Lung-Diseased	Lung-Scleroderma
+Hs_mouth_gingiva_healthy.v3.rp1	Mouth biopsy	Mouth	Gingiva	Normal	Healthy	?	?	?	?	Mouth-Normal	Mouth-Healthy	Gingiva-Normal	Gingiva-Healthy
+Hs_mouth_gingiva_healthy.v3.rp2	Mouth biopsy	Mouth	Gingiva	Normal	Healthy	?	?	?	?	Mouth-Normal	Mouth-Healthy	Gingiva-Normal	Gingiva-Healthy
+Hs_mouth_gingiva_mild_periodontitis.v3.rp1	Mouth biopsy	Mouth	Gingiva	Diseased	Periodontitis (Severe)	?	?	?	?	Mouth-Diseased	Mouth-Periodontitis (Severe)	Gingiva-Diseased	Gingiva-Periodontitis (Severe)
+Hs_mouth_gingiva_severe_periodontitis.v3.rp1	Mouth biopsy	Mouth	Gingiva	Diseased	Periodontitis (Mild)	?	?	?	?	Mouth-Diseased	Mouth-Periodontitis (Mild)	Gingiva-Diseased	Gingiva-Periodontitis (Mild)
+Hs_pancreas.rp1	Pancreas sample	Pancreas	Pancreas	Normal	Healthy	?	?	?	?	Pancreas-Normal	Pancreas-Healthy	Pancreas-Normal	Pancreas-Healthy
+Hs_pancreas.rp2	Pancreas sample	Pancreas	Pancreas	Normal	Healthy	?	?	?	?	Pancreas-Normal	Pancreas-Healthy	Pancreas-Normal	Pancreas-Healthy
+Hs_pancreas.rp3	Pancreas sample	Pancreas	Pancreas	Normal	Healthy	?	?	?	?	Pancreas-Normal	Pancreas-Healthy	Pancreas-Normal	Pancreas-Healthy
+Hs_pancreas.rp4	Pancreas sample	Pancreas	Pancreas	Normal	Healthy	?	?	?	?	Pancreas-Normal	Pancreas-Healthy	Pancreas-Normal	Pancreas-Healthy
+Hs_pancreas.rp5	Pancreas sample	Pancreas	Pancreas	Normal	Healthy	?	?	?	?	Pancreas-Normal	Pancreas-Healthy	Pancreas-Normal	Pancreas-Healthy
+Hs_pancreas.rp6	Pancreas sample	Pancreas	Pancreas	Normal	Healthy	?	?	?	?	Pancreas-Normal	Pancreas-Healthy	Pancreas-Normal	Pancreas-Healthy
+Hs_PBMC_10yM.rp1	PBMC	Blood	PBMC	Normal	Healthy	?	?	?	?	Blood-Normal	Blood-Healthy	PBMC-Normal	PBMC-Healthy
+Hs_PBMC_16yM.rp1	PBMC	Blood	PBMC	Normal	Healthy	?	?	?	?	Blood-Normal	Blood-Healthy	PBMC-Normal	PBMC-Healthy
+Hs_PBMC_Adult1M.rp1	PBMC	Blood	PBMC	Normal	Healthy	?	?	?	?	Blood-Normal	Blood-Healthy	PBMC-Normal	PBMC-Healthy
+Hs_PBMC_Adult2M.rp1	PBMC	Blood	PBMC	Normal	Healthy	?	?	?	?	Blood-Normal	Blood-Healthy	PBMC-Normal	PBMC-Healthy
+Hs_PBMC_Adult3F.rp1	PBMC	Blood	PBMC	Normal	Healthy	?	?	?	?	Blood-Normal	Blood-Healthy	PBMC-Normal	PBMC-Healthy
+Hs_pituitary_adult.v3.rp1	Pituitary sample	Pituitary	Pituitary	Normal	Healthy	?	37	?	?	Pituitary-Normal	Pituitary-Healthy	Pituitary-Normal	Pituitary-Healthy
+Hs_pituitary_adult.v3.rp2	Pituitary sample	Pituitary	Pituitary	Normal	Healthy	?	41	?	?	Pituitary-Normal	Pituitary-Healthy	Pituitary-Normal	Pituitary-Healthy
+Hs_pituitary_aged.v3.rp1	Pituitary sample	Pituitary	Pituitary	Normal	Healthy	?	85	?	?	Pituitary-Normal	Pituitary-Healthy	Pituitary-Normal	Pituitary-Healthy
+Hs_pituitary_aged.v3.rp2	Pituitary sample	Pituitary	Pituitary	Normal	Healthy	?	90	?	?	Pituitary-Normal	Pituitary-Healthy	Pituitary-Normal	Pituitary-Healthy
+Hs_skeletal_muscle_old_healthy.rp1	Skin biopsy	Skeletal Muscle	Skin	Normal	Healthy	?	Old	?	?	Skeletal Muscle-Normal	Skeletal Muscle-Healthy	Skin-Normal	Skin-Healthy
+Hs_skeletal_muscle_old_healthy.rp11	Skin biopsy	Skeletal Muscle	Skin	Normal	Healthy	?	Old	?	?	Skeletal Muscle-Normal	Skeletal Muscle-Healthy	Skin-Normal	Skin-Healthy
+Hs_skeletal_muscle_old_healthy.rp12	Skin biopsy	Skeletal Muscle	Skin	Normal	Healthy	?	Old	?	?	Skeletal Muscle-Normal	Skeletal Muscle-Healthy	Skin-Normal	Skin-Healthy
+Hs_skeletal_muscle_old_healthy.rp15	Skin biopsy	Skeletal Muscle	Skin	Normal	Healthy	?	Old	?	?	Skeletal Muscle-Normal	Skeletal Muscle-Healthy	Skin-Normal	Skin-Healthy
+Hs_skeletal_muscle_old_healthy.rp2	Skin biopsy	Skeletal Muscle	Skin	Normal	Healthy	?	Old	?	?	Skeletal Muscle-Normal	Skeletal Muscle-Healthy	Skin-Normal	Skin-Healthy
+Hs_skeletal_muscle_old_healthy.rp23	Skin biopsy	Skeletal Muscle	Skin	Normal	Healthy	?	Old	?	?	Skeletal Muscle-Normal	Skeletal Muscle-Healthy	Skin-Normal	Skin-Healthy
+Hs_skeletal_muscle_old_healthy.rp3	Skin biopsy	Skeletal Muscle	Skin	Normal	Healthy	?	Old	?	?	Skeletal Muscle-Normal	Skeletal Muscle-Healthy	Skin-Normal	Skin-Healthy
+Hs_skeletal_muscle_old_healthy.rp4	Skin biopsy	Skeletal Muscle	Skin	Normal	Healthy	?	Old	?	?	Skeletal Muscle-Normal	Skeletal Muscle-Healthy	Skin-Normal	Skin-Healthy
+Hs_skeletal_muscle_old_healthy.rp6	Skin biopsy	Skeletal Muscle	Skin	Normal	Healthy	?	Old	?	?	Skeletal Muscle-Normal	Skeletal Muscle-Healthy	Skin-Normal	Skin-Healthy
+Hs_skeletal_muscle_old_healthy.rp7	Skin biopsy	Skeletal Muscle	Skin	Normal	Healthy	?	Old	?	?	Skeletal Muscle-Normal	Skeletal Muscle-Healthy	Skin-Normal	Skin-Healthy
+Hs_skeletal_muscle_old_healthy.rp9	Skin biopsy	Skeletal Muscle	Skin	Normal	Healthy	?	Old	?	?	Skeletal Muscle-Normal	Skeletal Muscle-Healthy	Skin-Normal	Skin-Healthy
+Hs_skeletal_muscle_yng_healthy.rp10	Skin biopsy	Skeletal Muscle	Skin	Normal	Healthy	?	Young	?	?	Skeletal Muscle-Normal	Skeletal Muscle-Healthy	Skin-Normal	Skin-Healthy
+Hs_skeletal_muscle_yng_healthy.rp13	Skin biopsy	Skeletal Muscle	Skin	Normal	Healthy	?	Young	?	?	Skeletal Muscle-Normal	Skeletal Muscle-Healthy	Skin-Normal	Skin-Healthy
+Hs_skeletal_muscle_yng_healthy.rp21	Skin biopsy	Skeletal Muscle	Skin	Normal	Healthy	?	Young	?	?	Skeletal Muscle-Normal	Skeletal Muscle-Healthy	Skin-Normal	Skin-Healthy
+Hs_skeletal_muscle_yng_healthy.rp22	Skin biopsy	Skeletal Muscle	Skin	Normal	Healthy	?	Young	?	?	Skeletal Muscle-Normal	Skeletal Muscle-Healthy	Skin-Normal	Skin-Healthy
+Hs_skeletal_muscle_yng_healthy.rp5	Skin biopsy	Skeletal Muscle	Skin	Normal	Healthy	?	Young	?	?	Skeletal Muscle-Normal	Skeletal Muscle-Healthy	Skin-Normal	Skin-Healthy
+Hs_skeletal_muscle_yng_healthy.rp8	Skin biopsy	Skeletal Muscle	Skin	Normal	Healthy	?	Young	?	?	Skeletal Muscle-Normal	Skeletal Muscle-Healthy	Skin-Normal	Skin-Healthy
+Hs_testes_11yo.rp1	Testes	Testes	Testes	Normal	Healthy	?	?	Male	?	Testes-Normal	Testes-Healthy	Testes-Normal	Testes-Healthy
+Hs_testes_11yo.rp2	Testes	Testes	Testes	Normal	Healthy	?	?	Male	?	Testes-Normal	Testes-Healthy	Testes-Normal	Testes-Healthy
+Hs_testes_13yo.rp1	Testes	Testes	Testes	Normal	Healthy	?	?	Male	?	Testes-Normal	Testes-Healthy	Testes-Normal	Testes-Healthy
+Hs_testes_13yo.rp2	Testes	Testes	Testes	Normal	Healthy	?	?	Male	?	Testes-Normal	Testes-Healthy	Testes-Normal	Testes-Healthy
+Hs_testes_14yo.rp1	Testes	Testes	Testes	Normal	Healthy	?	?	Male	?	Testes-Normal	Testes-Healthy	Testes-Normal	Testes-Healthy
+Hs_testes_14yo.rp2	Testes	Testes	Testes	Normal	Healthy	?	?	Male	?	Testes-Normal	Testes-Healthy	Testes-Normal	Testes-Healthy
+Hs_testes_7yo.rp1	Testes	Testes	Testes	Normal	Healthy	?	?	Male	?	Testes-Normal	Testes-Healthy	Testes-Normal	Testes-Healthy
+Hs_testes_7yo.rp2	Testes	Testes	Testes	Normal	Healthy	?	?	Male	?	Testes-Normal	Testes-Healthy	Testes-Normal	Testes-Healthy
