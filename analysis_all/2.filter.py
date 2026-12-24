@@ -4,12 +4,11 @@ Pack the scRNA-seq data using scanpy, prep for scran normalisation
 
 """
 
-import time
+import time, gzip
 import matplotlib
 import scanpy as sc
 import numpy as np
 import matplotlib.pyplot as plt
-from scipy import io, sparse
 
 plt.rcParams['figure.figsize'] = (8,8)
 sc.settings.verbosity = 3
@@ -60,7 +59,7 @@ e = time.time()
 print(f"Sparse matrix exported in: {e - s:.1f} sec")
 """
 
-with open('gene_names.filtered.tsv', 'w') as oh:
+with gzip.open('gene_names.filtered.tsv.gz', 'wt') as oh:
     for g in adata.var_names:
         oh.write(f'{g}\n')
 

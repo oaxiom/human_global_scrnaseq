@@ -13,6 +13,7 @@ import scanpy as sc
 import matplotlib.pyplot as plt
 from glbase3 import glload
 import anndata
+import utils
 
 plt.rcParams['figure.figsize'] = (8,8)
 sc.settings.verbosity = 3
@@ -27,29 +28,6 @@ ensg = glload(os.path.expanduser('~/hg38/gencode/hg38_gencode_ensg_tes_v42.glb')
 ensg_to_symbol = {row['ensg']: row['name'] for row in ensg}
 
 samples = []
-
-def age_sex_ethnicity_parser(s: str):
-    if s.startswith('U'):
-        age = 'UU'
-    else:
-        age = s[0:2]
-
-    sex = 'NA'
-    ethnicity = 'NA'
-
-    if 'M' in s: sex = 'Male'
-    elif 'F' in s: sex = 'Female'
-
-    if s.endswith('AA'):
-        ethnicity = 'African American'
-    elif s.endswith('A'):
-        ethnicity = 'Asian'
-    elif s.endswith('L'):
-        ethnicity = 'Latino'
-    elif s.endswith('C'):
-        ethnicity = 'Caucasian'
-
-    return age, sex, ethnicity
 
 fh = open('sample_ids.tsv', 'w')
 fh.write('\t'.join(['replicate', 'sample_type', 'organ', 'tissue', 'disease_state', 'disease_label',
@@ -87,7 +65,7 @@ for f in sorted(list(glob.glob('../tecounts/adult*/tecounts/*.gz'))):
 
         disease_state = 'Normal'
         disease_label = "Healthy"
-        #age, sex, ethnicity = age_sex_ethnicity_parser(bf.split('_')[3])
+        #age, sex, ethnicity = utils.age_sex_ethnicity_parser(bf.split('_')[3])
 
     elif tissue == 'adult_bladder':
         organ = 'Bladder'
@@ -95,7 +73,7 @@ for f in sorted(list(glob.glob('../tecounts/adult*/tecounts/*.gz'))):
         tissue = 'Bladder'
         disease_state = 'Normal'
         disease_label = "Healthy"
-        age, sex, ethnicity = age_sex_ethnicity_parser(bf.split('_')[3])
+        age, sex, ethnicity = utils.age_sex_ethnicity_parser(bf.split('_')[3])
 
     elif tissue == 'adult_dorsolateral_prefrontal_cortex':
         organ = 'Brain'
@@ -130,9 +108,9 @@ for f in sorted(list(glob.glob('../tecounts/adult*/tecounts/*.gz'))):
             else:
                 t = bf.split('_')
                 if 'Y' in t[2]:
-                    age, sex, ethnicity = age_sex_ethnicity_parser(bf.split('_')[2])
+                    age, sex, ethnicity = utils.age_sex_ethnicity_parser(bf.split('_')[2])
                 elif 'Y' in t[3]:
-                    age, sex, ethnicity = age_sex_ethnicity_parser(bf.split('_')[3])
+                    age, sex, ethnicity = utils.age_sex_ethnicity_parser(bf.split('_')[3])
         sex = 'Female'
 
     elif tissue == 'adult_eye':
@@ -189,7 +167,7 @@ for f in sorted(list(glob.glob('../tecounts/adult*/tecounts/*.gz'))):
             disease_state = 'Diseased'
             disease_label = 'Fibrosis'
         method = 'snRNA-seq'
-        age, sex, ethnicity = age_sex_ethnicity_parser(bf.split('_')[3])
+        age, sex, ethnicity = utils.age_sex_ethnicity_parser(bf.split('_')[3])
 
     elif tissue == 'adult_lung':
         organ = 'Lung'
