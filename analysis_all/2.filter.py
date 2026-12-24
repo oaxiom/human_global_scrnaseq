@@ -23,7 +23,6 @@ print(adata)
 
 sc.pl.violin(adata, ['n_genes', 'n_counts'], groupby='replicate', size=0, log=False, rotation=90, cut=0, save='-qc1.pdf')
 
-
 adata.var['mt'] = adata.var_names.str.startswith('MT-')
 sc.pp.calculate_qc_metrics(adata, qc_vars=['mt'], percent_top=None, log1p=False, inplace=True)
 

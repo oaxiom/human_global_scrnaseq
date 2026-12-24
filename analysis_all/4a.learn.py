@@ -11,7 +11,7 @@ sc.settings.autoshow = False
 
 if __name__ == '__main__': # This solves a crazy weird bug in the joblib!
 
-    adata = sc.read('normed.scranpy.h5ad')
+    adata = sc.io.read('normed.scranpy.h5ad')
     print(adata)
 
     sc.pp.log1p(adata)

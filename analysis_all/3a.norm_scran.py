@@ -26,14 +26,14 @@ sc.tl.leiden(adata, key_added='quick_clusters', resolution=0.5, flavor='igraph',
 compute_sum_factors(adata, clusters='quick_clusters',
                             parallelize=False, # True == broken?
                             algorithm='CVXPY',
-                            max_size=12000,
+                            max_size=14000,
                             min_mean=0.1,
                             plotting=True,
                             lower_bound=0.4,
                             normalize_counts=True,
                             save_plots_dir='./scranpy/')
 
-e = time.time() # I omit the saving as this version does the / size_factors for you.
+e = time.time()
 
 # Size factors are in adata.obs['size_factors']
 
