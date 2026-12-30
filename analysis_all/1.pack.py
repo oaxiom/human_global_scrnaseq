@@ -29,14 +29,11 @@ ensg_to_symbol = {row['ensg']: row['name'] for row in ensg}
 
 samples = []
 
-fh = open('sample_ids.tsv', 'w')
-fh.write('\t'.join(['replicate', 'sample_type', 'organ', 'tissue', 'disease_state', 'disease_label',
-        'method', 'age', 'sex', 'ethnicity']))
-fh.write('\n')
-
 dummy_run = False
 
-for f in sorted(list(glob.glob('../tecounts/adult*/tecounts/*.gz'))):
+sample_meta_data = {}
+
+for idx, f in enumerate(sorted(list(glob.glob('../tecounts/adult*/tecounts/*.gz')))):
     if 'spliced' in f: continue
     if 'barcode' in f: continue
 
@@ -146,7 +143,7 @@ for f in sorted(list(glob.glob('../tecounts/adult*/tecounts/*.gz'))):
         if 'cells' in bf: method = 'scRNA-seq'
         elif 'nuclei' in bf: method = 'snRNA-seq'
 
-    elif tissue == 'adult_ileum':
+    elif tissue == 'adult_intestine':
         organ = 'Ileum'
         sample_type = 'Ileum biopsy'
         tissue = 'Ileum'
@@ -259,6 +256,14 @@ for f in sorted(list(glob.glob('../tecounts/adult*/tecounts/*.gz'))):
             disease_state = 'Diseased'
             disease_label = "Psoriasis"
 
+    elif tissue == 'adult_temporal_cortex':
+        organ = 'Brain'
+        sample_type = 'Temporal Cortex'
+        tissue = 'Temporal Cortex'
+        disease_state = 'Normal'
+        disease_label = "Healthy"
+        age, _, _ = utils.age_sex_ethnicity_parser(bf.split('_')[3])
+
     elif tissue == 'adult_testes':
         organ = 'Testes'
         sample_type = 'Testes'
@@ -290,9 +295,6 @@ for f in sorted(list(glob.glob('../tecounts/adult*/tecounts/*.gz'))):
         'tissue-disease_label': f'{tissue}-{disease_label}',
         }
 
-    fh.write('\t'.join(list(obs_add.values())))
-    fh.write('\n')
-
     print(obs_add)
     if 'X' in obs_add.values():
         print('>>> ERROR Values:', obs_add)
@@ -317,11 +319,12 @@ for f in sorted(list(glob.glob('../tecounts/adult*/tecounts/*.gz'))):
         # Do not filter gene here; concatenate joins on the union, so if a gene fails in a single sample, it will also be deleted from all other samples;
 
         # If the ann data has no cells, don't add it:
-
-        if len(sam.obs) >= 0 and len(sam.var) >= 0:
+        if sam.n_obs > 100: # Remove trivial samples as probable QC fails;
+            sample_meta_data[bf] = obs_add
             samples.append(sam)
 
-fh.close()
+        #if idx >= 4:
+        #    break
 
 if dummy_run:
     1/0
@@ -342,6 +345,23 @@ sc.pp.filter_cells(adata, min_genes=1000)
 sc.pp.filter_cells(adata, max_genes=8000)
 sc.pp.filter_cells(adata, min_counts=5000)
 sc.pp.filter_cells(adata, max_counts=50000)
+
+all_cell_counts = adata.obs['replicate'].value_counts()
+for sample_name, sample_values in sorted(sample_meta_data.items()):
+    try:
+        sample_meta_data[sample_name]['n_cells'] = all_cell_counts[sample_name]
+    except KeyError:
+        sample_meta_data[sample_name]['n_cells'] = 0
+
+# Add number of cells to the metadata;
+key_order = ['replicate', 'n_cells', 'sample_type',
+             'organ', 'tissue', 'disease_state', 'disease_label',
+             'method', 'age', 'sex', 'ethnicity']
+
+with open('sample_ids.tsv', 'w') as fh:
+    fh.write('{}\n'.format('\t'.join(key_order)))
+    for sample_name in sample_meta_data.keys():
+        fh.write('\t'.join([str(sample_meta_data[sample_name][s]) for s in key_order]) + '\n')
 
 print(adata)
 
