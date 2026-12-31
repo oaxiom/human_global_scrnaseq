@@ -5,6 +5,9 @@ __pycache__/
 
 .DS_Store
 *.h5ad
+*.Solo.out
+ss.Hs_*
+
 
 # C extensions
 *.so
