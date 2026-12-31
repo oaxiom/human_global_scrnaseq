@@ -31,6 +31,10 @@ samples = []
 
 dummy_run = False
 
+if not dummy_run:
+    utils.clean_up_previous_run()
+
+
 sample_meta_data = {}
 
 for idx, f in enumerate(sorted(list(glob.glob('../tecounts/adult*/tecounts/*.gz')))):
@@ -354,6 +358,7 @@ for sample_name, sample_values in sorted(sample_meta_data.items()):
         sample_meta_data[sample_name]['n_cells'] = 0
 
 # Add number of cells to the metadata;
+# TODO: Add GSE and other sample metadata;
 key_order = ['replicate', 'n_cells', 'sample_type',
              'organ', 'tissue', 'disease_state', 'disease_label',
              'method', 'age', 'sex', 'ethnicity']

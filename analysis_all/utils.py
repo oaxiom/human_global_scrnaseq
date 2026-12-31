@@ -1,3 +1,4 @@
+import os
 
 
 def age_sex_ethnicity_parser(s: str):
@@ -22,3 +23,12 @@ def age_sex_ethnicity_parser(s: str):
         ethnicity = 'Caucasian'
 
     return age, sex, ethnicity
+
+def clean_up_previous_run():
+    for (dirpath, dirnames, filenames) in os.walk('.'):
+        for filename in filenames:
+            if filename.endswith('.pdf'):
+                os.remove(f'{dirpath}/{filename}')
+            elif filename.endswith('.h5ad'):
+                os.remove(f'{dirpath}/{filename}')
+

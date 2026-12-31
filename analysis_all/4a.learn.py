@@ -24,19 +24,17 @@ if __name__ == '__main__': # This solves a crazy weird bug in the joblib!
     sc.pl.highly_variable_genes(adata, save='-highly_variable.pdf')
 
     # Calculate the visualizations
-    sc.pp.scale(adata, max_value=10, zero_center=False)
+    sc.pp.scale(adata, max_value=12, zero_center=False)
 
     sc.pp.pca(adata, n_comps=100, svd_solver='arpack')
     sc.pl.pca_variance_ratio(adata, log=True, save='-pca_variance.pdf')
 
-    sc.pp.harmony_integrate(adata, 'replicate',
-        adjusted_basis='X_pca',
+    sc.pp.harmony_integrate(adata, 'obs.replicate',
         # decreasing theta and increasing lambda, to achieve a less integrated embedding
-        theta=1, # default value is 1.0 ?! Although the docs say it is 2.0 in the R version.
         max_iter_harmony=50,
         )
 
-    sc.pp.neighbors(adata)
+    sc.pp.neighbors(adata, use_rep="pca_harmony")
 
     '''
     import bbknn
